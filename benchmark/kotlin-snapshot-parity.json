@@ -1,0 +1,37 @@
+{
+  "GAME": [
+    {
+      "id": 572,
+      "maxLogitError": 1.4209747E-4,
+      "argmaxMatch": true
+    },
+    {
+      "id": 715,
+      "maxLogitError": 2.7179718E-4,
+      "argmaxMatch": true
+    }
+  ],
+  "PROSE": [
+    {
+      "id": 572,
+      "maxLogitError": 7.069111E-5,
+      "argmaxMatch": true
+    },
+    {
+      "id": 715,
+      "maxLogitError": 1.1563301E-4,
+      "argmaxMatch": true
+    }
+  ],
+  "WRITER_ADAPTER": 4.7683716E-7,
+  "BRIDGE_FORWARD": 2.3841858E-7,
+  "BRIDGE_REVERSE": 1.1920929E-7,
+  "N_HEAD": 2.9802322E-8,
+  "NEURAL_SELECTOR": 2.861023E-6,
+  "TRI_STATE": 4.172325E-7,
+  "reader_valid": 4.708767E-6,
+  "reader_abstain": 3.2484531E-6,
+  "tokenizerMatch": true,
+  "grammarMatches": 5,
+  "scope": "Actual full snapshot CPU JNI numerical parity; short fixture only; Android device not run."
+}

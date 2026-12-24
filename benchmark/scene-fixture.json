@@ -1,0 +1,31 @@
+{
+  "fixture_id": "fresh-0-1",
+  "segments": [
+    "{\"beats\":[{\"index\":0,\"resolved_event\":{\"actor\":\"prince\",\"object\":\"sword\",\"predicate\":\"holds\"},\"status\":\"required\"}],\"intent\":\"narrate resolved event\",\"narrative_context\":\"Move quickly. One incidental descriptive detail may be appropriate.\",\"tempo\":\"brisk\"}",
+    "{\"edges\":[{\"authority\":\"resolved_fixture_event\",\"predicate\":\"holds\",\"source\":\"S1\",\"target\":\"S2\"},{\"authority\":\"fixture_visible_fact\",\"optional_in_narration\":true,\"predicate\":\"has_descriptor\",\"source\":\"S1\",\"target\":\"M1\"},{\"authority\":\"fixture_visible_fact\",\"optional_in_narration\":true,\"predicate\":\"has_descriptor\",\"source\":\"S1\",\"target\":\"M2\"},{\"authority\":\"fixture_visible_fact\",\"optional_in_narration\":true,\"predicate\":\"has_descriptor\",\"source\":\"S1\",\"target\":\"M3\"}],\"nodes\":[{\"id\":\"S1\",\"identity_scope\":\"fixture_snapshot\",\"kind\":\"actor\",\"label\":\"prince\"},{\"id\":\"S2\",\"identity_scope\":\"fixture_snapshot\",\"kind\":\"object\",\"label\":\"sword\"},{\"id\":\"M1\",\"identity_scope\":\"fixture_snapshot\",\"kind\":\"descriptor\",\"label\":\"brave\",\"narrative_focus_rank\":1},{\"id\":\"M2\",\"identity_scope\":\"fixture_snapshot\",\"kind\":\"descriptor\",\"label\":\"young\",\"narrative_focus_rank\":0},{\"id\":\"M3\",\"identity_scope\":\"fixture_snapshot\",\"kind\":\"descriptor\",\"label\":\"weary\",\"narrative_focus_rank\":2}],\"persistent_ids\":false,\"source\":\"synthetic_resolved_engine_fixture\"}",
+    "{\"actor_ref\":\"S1\",\"forbid_unsupported_world_mutations\":true,\"preserve_player_agency\":true,\"tense\":\"present\",\"viewpoint\":\"third_person_observer\"}"
+  ],
+  "prosePrompt": "<fantasy><facts>Write one complete sentence. Actor: prince; action: holds; object: sword; established descriptive words: brave, young, weary.\n<scene>",
+  "actor": "prince",
+  "predicate": "holds",
+  "objectName": "sword",
+  "descriptors": [
+    "weary",
+    "brave",
+    "young"
+  ],
+  "priorities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "expectedN": 6,
+  "expectedMask": 4,
+  "source_engine_hash": "7762d6f19464ab49228d904f995db2467141694eb4648af85a3ee243ceb9a18c"
+}

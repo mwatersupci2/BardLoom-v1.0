@@ -1,0 +1,191 @@
+{
+  "scope": "Actual FP16-export-equivalent weights, FP32 neural accumulation on RTX; FP16 KV cache; two token steps per backbone. Native CPU numerical parity, not quality.",
+  "backbones": {
+    "GAME": [
+      {
+        "token": 572,
+        "seconds": 0.16180025110952556,
+        "hidden": {
+          "max_abs": 0.0002535581588745117,
+          "mean_abs": 4.3651907617459074e-05,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "logits": {
+          "max_abs": 0.00014209747314453125,
+          "mean_abs": 2.5111003196798265e-05,
+          "cosine": 1.0000001192092896,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "pre": {
+          "max_abs": 0.00040090084075927734,
+          "mean_abs": 8.770412387093529e-05,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        }
+      },
+      {
+        "token": 715,
+        "seconds": 0.11009455285966396,
+        "hidden": {
+          "max_abs": 0.0002334117889404297,
+          "mean_abs": 5.778354170615785e-05,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "logits": {
+          "max_abs": 0.00027179718017578125,
+          "mean_abs": 6.308064621407539e-05,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "pre": {
+          "max_abs": 0.00054168701171875,
+          "mean_abs": 0.000113904126919806,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        }
+      }
+    ],
+    "PROSE": [
+      {
+        "token": 572,
+        "seconds": 0.16457478213123977,
+        "hidden": {
+          "max_abs": 8.177757263183594e-05,
+          "mean_abs": 1.532591886643786e-05,
+          "cosine": 0.9999999403953552,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "logits": {
+          "max_abs": 7.069110870361328e-05,
+          "mean_abs": 1.3982140444568358e-05,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "pre": {
+          "max_abs": 0.0001415461301803589,
+          "mean_abs": 3.2159929105546325e-05,
+          "cosine": 0.9999999403953552,
+          "argmax_match": true,
+          "all_finite": true
+        }
+      },
+      {
+        "token": 715,
+        "seconds": 0.11170411412604153,
+        "hidden": {
+          "max_abs": 0.0001068115234375,
+          "mean_abs": 1.9982018784503452e-05,
+          "cosine": 1.0,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "logits": {
+          "max_abs": 0.00011563301086425781,
+          "mean_abs": 1.822385092964396e-05,
+          "cosine": 1.0000001192092896,
+          "argmax_match": true,
+          "all_finite": true
+        },
+        "pre": {
+          "max_abs": 0.00022220611572265625,
+          "mean_abs": 4.0261638787342235e-05,
+          "cosine": 0.9999999403953552,
+          "argmax_match": true,
+          "all_finite": true
+        }
+      }
+    ]
+  },
+  "heads": {
+    "WRITER_ADAPTER": {
+      "max_abs": 4.76837158203125e-07,
+      "mean_abs": 5.737698760555077e-09,
+      "cosine": 1.0,
+      "argmax_match": true,
+      "all_finite": true
+    },
+    "BRIDGE_FORWARD": {
+      "max_abs": 2.384185791015625e-07,
+      "mean_abs": 7.472408469766378e-09,
+      "cosine": 0.9999999403953552,
+      "argmax_match": true,
+      "all_finite": true
+    },
+    "BRIDGE_REVERSE": {
+      "max_abs": 1.1920928955078125e-07,
+      "mean_abs": 1.3848572288921446e-09,
+      "cosine": 1.0000001192092896,
+      "argmax_match": true,
+      "all_finite": true
+    },
+    "N_HEAD": {
+      "max_abs": 2.9802322387695312e-08,
+      "mean_abs": 1.1175870895385742e-08,
+      "cosine": 1.0,
+      "argmax_match": true,
+      "all_finite": true
+    },
+    "NEURAL_SELECTOR": {
+      "max_abs": 2.86102294921875e-06,
+      "mean_abs": 8.502975106239319e-07,
+      "cosine": 0.9999999403953552,
+      "argmax_match": true,
+      "all_finite": true
+    },
+    "TRI_STATE": {
+      "max_abs": 4.172325134277344e-07,
+      "mean_abs": 2.5828680350059585e-07,
+      "cosine": 0.9999999403953552,
+      "argmax_match": true,
+      "all_finite": true
+    },
+    "reader_valid": {
+      "mixed": {
+        "max_abs": 4.708766937255859e-06,
+        "mean_abs": 2.367868123798189e-09,
+        "cosine": 1.0000001192092896,
+        "argmax_match": true,
+        "all_finite": true
+      },
+      "neural": {
+        "max_abs": 4.842877388000488e-06,
+        "mean_abs": 2.434035639709009e-09,
+        "cosine": 1.0,
+        "argmax_match": true,
+        "all_finite": true
+      },
+      "gate_abs": 1.30385160446167e-08,
+      "gate": 0.02765132114291191
+    },
+    "reader_abstain": {
+      "mixed": {
+        "max_abs": 3.248453140258789e-06,
+        "mean_abs": 1.5870846858945242e-09,
+        "cosine": 1.0,
+        "argmax_match": true,
+        "all_finite": true
+      },
+      "neural": {
+        "max_abs": 3.248453140258789e-06,
+        "mean_abs": 1.5870846858945242e-09,
+        "cosine": 1.0,
+        "argmax_match": true,
+        "all_finite": true
+      },
+      "gate_abs": 0.0,
+      "gate": 0.0
+    }
+  },
+  "seconds": 6.251565492013469,
+  "quality_claim": false
+}
