@@ -34,6 +34,17 @@ The BardLoom name, branding, and contributor names may not be used to imply affi
 
 Any authorized licensee must obtain a separate written license defining permitted uses and conditions. Contractual limitations, indemnification, and other obligations are governed by that agreement where applicable; this public notice is not a grant of rights or a substitute for such an agreement.
 
+## Model weights and downloads
+
+For authorized users and integrations only. The complete model weights are **not stored in Git history** because of their size. They are included in the benchmark release asset:
+
+- [Download BARD HYBRID 20 native model archive (FP16 weights and runtime; 2,022,594,560 bytes)](https://github.com/mwatersupci2/BardLoom-v1.0/releases/download/v1.0-benchmark/BARD-HYBRID-20-native.tar)
+- [Download Android Zig SDK (source and compiled ARM64 library, no weights)](https://github.com/mwatersupci2/BardLoom-v1.0/releases/download/v1.0-benchmark/BARD-HYBRID-20-Android-Zig-SDK.zip)
+
+The TAR contains `BARD-HYBRID-20/tensors/GAME.bin`, `PROSE.bin`, `BRIDGE.bin`, `N_HEAD.bin`, `NEURAL_SELECTOR.bin`, `TRI_STATE.bin`, all three reader variants, and the writer-adapter weights. It also contains the model manifest, tokenizer and portable native runtime. Extract it using `tar -xf BARD-HYBRID-20-native.tar` and point the authorized integration at the extracted `BARD-HYBRID-20/` directory.
+
+Archive SHA-256: `d1ef7b06eab7d0e32a71abb40bcafaab6afedfbcbae254b34afe9f953174b299` (matches the GitHub uploaded asset digest). Original training-format checkpoints are retained on the owner's server.
+
 ## Repository
 
 - `runtime/`: Zig inference, cited grammar functions, native C ABI, Kotlin/JNI and tests.
