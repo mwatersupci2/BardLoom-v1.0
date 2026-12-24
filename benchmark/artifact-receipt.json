@@ -1,0 +1,11 @@
+{
+  "source_zip": {
+    "bytes": 1376144,
+    "sha256": "9d09409e753eaeefd9327bc67fc8cfe6392b459a095df607ca8a7b6e8af40a1d"
+  },
+  "native_tar": {
+    "bytes": 2022594560,
+    "sha256": "d1ef7b06eab7d0e32a71abb40bcafaab6afedfbcbae254b34afe9f953174b299"
+  },
+  "arm64_sha256": "9828618c6f3e01a1445c1f236af7932a2be85c05ca8e2bfbeea22942148043fe"
+}
