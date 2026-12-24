@@ -1,0 +1,104 @@
+{
+  "scope": "Exact PD printed adverb subentry evidence; no automatic semantic frame inference or corpus admission.",
+  "rows": [
+    {
+      "word": "quietly",
+      "source_id": "38699",
+      "edition_sha256": "b75298127f3d5c471b7fafd1d7287d3392c08e1eb55932f41221b7c400a01918",
+      "offset_start": 1252614,
+      "offset_end": 1252632,
+      "span": "_adv._\nQU[=I]'ETLY",
+      "span_sha256": "389a23b44430e74cb4b4a79f50eef74629f83e01003a94b9441c54250bd569c8",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "slowly",
+      "source_id": "38700",
+      "edition_sha256": "ac844ddec8263cb3c71a6fcab61104f2d5e62334f0f4ff4f1cbfb17ba10fbb03",
+      "offset_start": 633858,
+      "offset_end": 633872,
+      "span": "_adv._ SLOW'LY",
+      "span_sha256": "3f76a5ece6a50b473aaff4503638007461d8ca286e2c8115a76cf097ab467408",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "swiftly",
+      "source_id": "38700",
+      "edition_sha256": "ac844ddec8263cb3c71a6fcab61104f2d5e62334f0f4ff4f1cbfb17ba10fbb03",
+      "offset_start": 1169721,
+      "offset_end": 1169736,
+      "span": "_adv._ SWIFT'LY",
+      "span_sha256": "ee8993c1a23d0eb1368dada4b5de4c07d1fd25225a4f8fffdfef2669944bdb2a",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "softly",
+      "source_id": "38700",
+      "edition_sha256": "ac844ddec8263cb3c71a6fcab61104f2d5e62334f0f4ff4f1cbfb17ba10fbb03",
+      "offset_start": 693303,
+      "offset_end": 693317,
+      "span": "_adv._ SOFT'LY",
+      "span_sha256": "9737c2fadccbce68454142a8d89cffdc8d5cc4aa5ce2422fa6f065b624b65d3e",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "gently",
+      "source_id": "38538",
+      "edition_sha256": "b57de77aebc70cfe778266b5c7732ad3806dbb7cc5b6cdb82a2db71af943538a",
+      "offset_start": 733700,
+      "offset_end": 733714,
+      "span": "_adv._\nGENT'LY",
+      "span_sha256": "be1d70455557a1215737ee703863b2800f51c69f98054bf09760a13f36b13b40",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "carefully",
+      "source_id": "37683",
+      "edition_sha256": "00a4f3ef29d7b3ec4af4050ede8e4b6d3ca020f8b756c85df37313f4d8126012",
+      "offset_start": 1070764,
+      "offset_end": 1070781,
+      "span": "_adv._ CARE'FULLY",
+      "span_sha256": "98f114d4df7c4ec5d4dcb2a03688ade81900d65b4ab2cbee2d62b0767762bd21",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "quickly",
+      "source_id": "38699",
+      "edition_sha256": "b75298127f3d5c471b7fafd1d7287d3392c08e1eb55932f41221b7c400a01918",
+      "offset_start": 1248443,
+      "offset_end": 1248458,
+      "span": "_adv._\nQUICK'LY",
+      "span_sha256": "20b7212e856d9dddfe5bfa992b0079c7f2d2eae7816da2bcd03cee35d8765fff",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "boldly",
+      "source_id": "37683",
+      "edition_sha256": "00a4f3ef29d7b3ec4af4050ede8e4b6d3ca020f8b756c85df37313f4d8126012",
+      "offset_start": 796429,
+      "offset_end": 796443,
+      "span": "_adv._ BOLD'LY",
+      "span_sha256": "240d3f02c35962cacbec07cdc5cf5549f7747644818257bdccbccdc16edaa698",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    },
+    {
+      "word": "silently",
+      "source_id": "38700",
+      "edition_sha256": "ac844ddec8263cb3c71a6fcab61104f2d5e62334f0f4ff4f1cbfb17ba10fbb03",
+      "offset_start": 541586,
+      "offset_end": 541605,
+      "span": "_adv._\nS[=I]'LENTLY",
+      "span_sha256": "bd82fda86ac1a1e73c602e6f7c7c106cd917fc8912d86593efbdb00d04c93af7",
+      "source_pos": "adv.",
+      "category": "local manner VP adjunct; independently annotated"
+    }
+  ]
+}

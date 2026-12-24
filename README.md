@@ -2,10 +2,11 @@
 
 An experimental neuro-symbolic small language model with a native Zig inference engine.
 
-BardLoom's first benchmark snapshot is **BARD HYBRID 20**. Python/PyTorch is the research and GPU-training environment; the native Zig runtime performs CPU inference, exposed through a portable C ABI and Kotlin/JNI adapter. GAME and PROSE are separate 502M-parameter networks connected by a learned bidirectional bridge. Deterministic grammar provides structural evidence, not handwritten literary preference.
+First benchmark: **BARD HYBRID 20**. Python/PyTorch is for GPU training and research; Zig handles portable CPU inference, with C ABI and Kotlin/JNI for games. Separate GAME and PROSE networks (502M parameters each) communicate through a learned bidirectional bridge. Formal grammar provides evidence, never handwritten style preferences.
 
-## Status
+## Repository
 
-Research-only private development. The 20-pass experiment overfit independent prose; no production-quality claim or commercial redistribution clearance is made. Android ARM64 cross-compilation and short actual-weight desktop numerical validation are separate from real handset performance. The original weights, provenance, and experimental controls are preserved on the owner's server. Source and artifact verification will be added here.
+- `runtime/`: Zig inference, cited grammar functions, native C ABI, Kotlin/JNI and tests.
+- `benchmark/`: snapshot metadata and numerical results (added separately).
 
-Keep this repository private until the owner has reviewed the model and corpus rights and approved publication.
+Research-only private development. The 20-pass experiment overfit independent prose; no production quality or commercial redistribution clearance is claimed. Android ARM64 cross-compilation and actual-weight desktop numerical validation are separate from phone performance. Original checkpoints and controls remain on the server. Keep private until the owner approves a release and reviews rights.

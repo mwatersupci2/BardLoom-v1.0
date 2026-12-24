@@ -1,0 +1,11 @@
+__pycache__/
+*.pt
+*.bin
+*.tar
+*.zip
+*.so
+*.jar
+.zig-cache/
+zig-out/
+.env
+.env.*

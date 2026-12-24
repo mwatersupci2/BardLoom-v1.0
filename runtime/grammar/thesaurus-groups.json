@@ -1,0 +1,401 @@
+[
+  {
+    "group": "abide",
+    "lemmas": [
+      "bear",
+      "wait"
+    ],
+    "forms": [
+      "bear",
+      "bears",
+      "wait",
+      "waited",
+      "waits"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 29200,
+    "end_char": 29447,
+    "source_excerpt_sha256": "3701619fc6cd9a2cb9ac08726dd5f74528d2733cec8214bd7b2e7290086056ea",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "allay",
+    "lemmas": [
+      "quiet",
+      "still"
+    ],
+    "forms": [
+      "quiet",
+      "still"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 89258,
+    "end_char": 89383,
+    "source_excerpt_sha256": "66eafd6354883c83372bf9d45bf9f599ce3d3d39a17a4ddf6c0f29cb12ba568d",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "amiable",
+    "lemmas": [
+      "gentle",
+      "sweet"
+    ],
+    "forms": [
+      "gentle",
+      "sweet"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 114329,
+    "end_char": 114546,
+    "source_excerpt_sha256": "47cd6964df0d488395b9d9a6ee0ccb6deaa9896e5e664137f2fed37c0a5965d3",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "announce",
+    "lemmas": [
+      "say",
+      "tell"
+    ],
+    "forms": [
+      "said",
+      "say",
+      "says",
+      "tell",
+      "tells",
+      "told"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 124605,
+    "end_char": 124904,
+    "source_excerpt_sha256": "00e912882cee6a3f11457f53b81aef1e96009ade33e03e4e991cf5c43220cda1",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "bend",
+    "lemmas": [
+      "bow",
+      "turn"
+    ],
+    "forms": [
+      "bow",
+      "bowed",
+      "bows",
+      "turn",
+      "turned",
+      "turns"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 204025,
+    "end_char": 204217,
+    "source_excerpt_sha256": "1b823bc058ee17acdb8a805c75eca5ebc6c215dcab63b06bb6fa4282cd1f605d",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "calm",
+    "lemmas": [
+      "quiet",
+      "still"
+    ],
+    "forms": [
+      "quiet",
+      "still"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 233599,
+    "end_char": 233859,
+    "source_excerpt_sha256": "c461bf42bfe4e19b8844e88bbeba522401060a6d745372885b49f55fd5708675",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "carry",
+    "lemmas": [
+      "bear",
+      "bring",
+      "carry",
+      "lift",
+      "take"
+    ],
+    "forms": [
+      "bear",
+      "bears",
+      "bring",
+      "brings",
+      "brought",
+      "carried",
+      "carries",
+      "carry",
+      "lift",
+      "lifted",
+      "lifts",
+      "take",
+      "takes",
+      "took"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 244274,
+    "end_char": 244389,
+    "source_excerpt_sha256": "e8fffee5149f02abde3e2f364952273c5e3ef31d40159f9be88929541078a5e0",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "convey",
+    "lemmas": [
+      "carry",
+      "give"
+    ],
+    "forms": [
+      "carried",
+      "carries",
+      "carry",
+      "gave",
+      "give",
+      "gives"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 299235,
+    "end_char": 299351,
+    "source_excerpt_sha256": "a7031169b1bcf9745442e5e946db2d5682c6b3d70947701f1d931e73cb4168cf",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "dark",
+    "lemmas": [
+      "black",
+      "dark"
+    ],
+    "forms": [
+      "black",
+      "dark"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 304446,
+    "end_char": 304615,
+    "source_excerpt_sha256": "9cb7cbeff60a35d2e147507ac00f9f1b092459dcaa80bc61ea2ecd8514f41ddf",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "entrance",
+    "lemmas": [
+      "door",
+      "gate"
+    ],
+    "forms": [
+      "door",
+      "doors",
+      "gate",
+      "gates"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 382740,
+    "end_char": 382968,
+    "source_excerpt_sha256": "be5163e1e529bb85521f29cbd9069270cdf52c94371f5693ef4a44bbba7a30b5",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "high",
+    "lemmas": [
+      "high",
+      "tall"
+    ],
+    "forms": [
+      "high",
+      "tall"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 489310,
+    "end_char": 489425,
+    "source_excerpt_sha256": "f3ee8ee8c674545bf52b668818f87fe96b7ce172f5c2814f9c3809a19116dbf2",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "keep",
+    "lemmas": [
+      "carry",
+      "hold"
+    ],
+    "forms": [
+      "carried",
+      "carries",
+      "carry",
+      "held",
+      "hold",
+      "holds"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 555854,
+    "end_char": 556085,
+    "source_excerpt_sha256": "c9f9168e63b1ee1dbeaef69ba88088c8fad00d53a09b04448abf670878c406b8",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "large",
+    "lemmas": [
+      "great",
+      "wide"
+    ],
+    "forms": [
+      "great",
+      "wide"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 563849,
+    "end_char": 564125,
+    "source_excerpt_sha256": "87b8e4abbe060cc5d448bfb56a6975c5ef862c99f55f665065af6bcef3b9ee06",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "obscure",
+    "lemmas": [
+      "dark",
+      "deep"
+    ],
+    "forms": [
+      "dark",
+      "deep"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 626618,
+    "end_char": 626979,
+    "source_excerpt_sha256": "6ff50fcc7f129da057f4e8d33c66485f947fdb94de075bcc0cb0edd43241f695",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "reach",
+    "lemmas": [
+      "arrive",
+      "enter"
+    ],
+    "forms": [
+      "arrive",
+      "arrived",
+      "arrives",
+      "enter",
+      "entered",
+      "enters"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 736404,
+    "end_char": 736483,
+    "source_excerpt_sha256": "85ce7e6b38af679d29833fa56277187958d94cef4d331056b9ef978348f04ef5",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "rest",
+    "lemmas": [
+      "quiet",
+      "sleep"
+    ],
+    "forms": [
+      "quiet",
+      "sleep",
+      "sleeps",
+      "slept"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 767696,
+    "end_char": 767981,
+    "source_excerpt_sha256": "01fc0ecb0454921ed869d00382b4c1056374166e8c9874904e197bbeabfda73a",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "speak",
+    "lemmas": [
+      "say",
+      "speak",
+      "tell"
+    ],
+    "forms": [
+      "said",
+      "say",
+      "says",
+      "speak",
+      "speaks",
+      "spoke",
+      "tell",
+      "tells",
+      "told"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 829473,
+    "end_char": 829665,
+    "source_excerpt_sha256": "53d08eb855bed86b06bfca4a33f038ca5d95f69ba2f0b4358527b3c5d44004fb",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "state",
+    "lemmas": [
+      "say",
+      "tell"
+    ],
+    "forms": [
+      "said",
+      "say",
+      "says",
+      "tell",
+      "tells",
+      "told"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 835231,
+    "end_char": 835528,
+    "source_excerpt_sha256": "aa980a75be523c7d3d48c300b80778a5f7b8b79b9f354e7fcbf3818205cf37f2",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "support",
+    "lemmas": [
+      "bear",
+      "carry"
+    ],
+    "forms": [
+      "bear",
+      "bears",
+      "carried",
+      "carries",
+      "carry"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 850312,
+    "end_char": 850431,
+    "source_excerpt_sha256": "9f44a227e25f1c61c95840dc47425f5696eb595f0bdf0ed5928841070f92b0ac",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  },
+  {
+    "group": "way",
+    "lemmas": [
+      "path",
+      "road"
+    ],
+    "forms": [
+      "path",
+      "paths",
+      "road",
+      "roads"
+    ],
+    "source_id": "28900",
+    "body_sha256": "80c02ff138dba8935ecf23c16d105a6d8f124f4e8fa1544398627f3b2d74dca1",
+    "start_char": 908590,
+    "end_char": 908840,
+    "source_excerpt_sha256": "8fdcc8740b81d16c3ebdde9cb537201b0fe79e5f9253c2617c66bd9f2b3c0835",
+    "scope": "related-word list, not semantic equivalence; contextual distinctions explicitly preserved. Random topical lexical pool only."
+  }
+]
